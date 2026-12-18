@@ -1,3 +1,110 @@
 {
-  "chapter_1": {"status": "not_started", "words": 0}
+  "chapter_1": {
+    "status": "minimal",
+    "words": 170,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-1.md"
+  },
+  "chapter_2": {
+    "status": "minimal",
+    "words": 135,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-2.md"
+  },
+  "chapter_3": {
+    "status": "minimal",
+    "words": 171,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-3.md"
+  },
+  "chapter_4": {
+    "status": "minimal",
+    "words": 152,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-4.md"
+  },
+  "chapter_5": {
+    "status": "minimal",
+    "words": 147,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-5.md"
+  },
+  "chapter_6": {
+    "status": "minimal",
+    "words": 172,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-6.md"
+  },
+  "chapter_7": {
+    "status": "minimal",
+    "words": 173,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-7.md"
+  },
+  "chapter_8": {
+    "status": "minimal",
+    "words": 187,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-8.md"
+  },
+  "chapter_9": {
+    "status": "minimal",
+    "words": 155,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-9.md"
+  },
+  "chapter_10": {
+    "status": "minimal",
+    "words": 205,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-10.md"
+  },
+  "chapter_11": {
+    "status": "minimal",
+    "words": 175,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-11.md"
+  },
+  "chapter_12": {
+    "status": "minimal",
+    "words": 213,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-12.md"
+  },
+  "chapter_13": {
+    "status": "minimal",
+    "words": 206,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-13.md"
+  },
+  "chapter_14": {
+    "status": "minimal",
+    "words": 253,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-14.md"
+  },
+  "chapter_15": {
+    "status": "minimal",
+    "words": 283,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-15.md"
+  },
+  "chapter_16": {
+    "status": "minimal",
+    "words": 340,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-16.md"
+  },
+  "chapter_17": {
+    "status": "minimal",
+    "words": 235,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-17.md"
+  },
+  "chapter_18": {
+    "status": "minimal",
+    "words": 252,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-18.md"
+  }
 }

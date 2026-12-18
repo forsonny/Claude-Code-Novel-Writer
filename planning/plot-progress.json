@@ -1,8 +1,12 @@
 {
   "current_chapter": 1,
   "current_scene": 1,
-  "total_words": 0,
-  "chapter_status": "not_started",
-  "last_action": "initialized",
-  "next_milestone": "create_outline"
+  "total_words": 3624,
+  "chapter_status": "minimal",
+  "last_action": "state_synchronized",
+  "next_milestone": "complete_chapter_1",
+  "novel_title": "Untitled",
+  "target_words": 90000,
+  "chapters_completed": [],
+  "last_sync_time": "2026-12-18T16:13:59.395021Z"
 }
