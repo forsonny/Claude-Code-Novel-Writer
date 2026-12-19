@@ -1,12 +1,313 @@
 {
-  "title": "",
-  "genre": "fantasy",
-  "target_word_count": 90000,
-  "total_chapters": 30,
-  "acts": {
-    "act_1": {"chapters": [1,2,3,4,5,6,7,8,9,10], "theme": "setup"},
-    "act_2": {"chapters": [11,12,13,14,15,16,17,18,19,20], "theme": "confrontation"},
-    "act_3": {"chapters": [21,22,23,24,25,26,27,28,29,30], "theme": "resolution"}
+  "title": "两家之隙",
+  "genre": "adult_contemporary_urban_fantasy",
+  "target_word_count": 72000,
+  "total_chapters": 18,
+  "content_rules": {
+    "all_characters_adult": true,
+    "omit_ages_in_prose": true,
+    "use_relationships_only": true,
+    "excluded_elements": ["minor_references", "elementary_uniforms", "high_school_labels"]
   },
-  "chapters": {}
+  "acts": {
+    "act_1": {
+      "chapters": [1, 2, 3, 4, 5, 6],
+      "theme": "家庭裂痕、越界与报复、初步和解"
+    },
+    "act_2": {
+      "chapters": [7, 8, 9, 10, 11, 12],
+      "theme": "两家深度纠缠、关系暴露、六人格局与能力觉醒"
+    },
+    "act_3": {
+      "chapters": [13, 14, 15, 16, 17, 18],
+      "theme": "日常升级、程伦回归、黑帮危机解决与六人共同生活及俱乐部"
+    }
+  },
+  "chapters": {
+    "1": {
+      "title": "第一章：夫妻感情不和，父援交同学家妹",
+      "rating": "nsfw",
+      "pov": "柳永（前半） / 柳建国与旁观视角（宾馆段）",
+      "outline_ref": "planning/大纲.md#第一章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#姿势", "worldbuilding/knowledge/玩法.md#躯干"],
+      "summary": "交代柳永家庭矛盾与主要人物关系（柳永、柳建国、苏杭、程虎、程雅）。父母激烈争吵后，柳建国借口出门，柳永尾随至宾馆；程虎留在柳家安慰苏杭。柳建国在宾馆与程雅约会并发生亲密关系（占主要篇幅），柳永在门外/暗处确认真相。",
+      "beats": [
+        "开篇建立柳永与程虎的发小/同学关系（不写年龄）及柳家长期冷战氛围",
+        "晚间柳建国与苏杭激烈争吵，柳建国借口加班离开，程虎留在家中安慰苏杭",
+        "柳永跟踪柳建国至宾馆，发现对方约见的竟是程虎的妹妹程雅",
+        "大篇幅描写柳建国与程雅在宾馆内的亲密过程（采用大纲指定玩法与玩法库细节）",
+        "柳永震惊退回，埋下回家后的危机伏笔"
+      ],
+      "target_words": 4000
+    },
+    "2": {
+      "title": "第二章：矮个同学趁虚绿母",
+      "rating": "nsfw",
+      "pov": "程虎 / 柳永（结尾）",
+      "outline_ref": "planning/大纲.md#第二章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#头部", "worldbuilding/knowledge/玩法.md#躯干"],
+      "summary": "交代程虎家境（母亲王晓，父亲程伦欠债跑路）与其矛盾心态。回溯第一章之前程虎借安慰之名与苏杭的四次逐步升级的私下接触，再接续第一章结尾：柳永回家后表面一切如常，程虎与苏杭却在厨房暗度陈仓。",
+      "beats": [
+        "交代程虎家庭拮据与程伦跑路背景，刻画程虎复杂心理",
+        "回溯此前四次程虎与苏杭私下升级的关系（严格按大纲四阶段节奏与玩法库细节）",
+        "衔接第一章结尾：柳永疲惫归家，餐桌表面平静",
+        "厨房隐蔽亲密互动，强化悬念与背德反差"
+      ],
+      "target_words": 4500
+    },
+    "3": {
+      "title": "第三章：为报复柳永草同学母",
+      "rating": "nsfw",
+      "pov": "柳永",
+      "outline_ref": "planning/大纲.md#第三章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#姿势", "worldbuilding/knowledge/玩法.md#头部"],
+      "summary": "柳永在家打游戏时因程虎久去卫生间及苏杭送水果时的破绽起疑，暗中偷拍到程虎与苏杭的证据。愤怒之下，柳永携证据找上王晓，迫使其顺从，完成两次递进式报复，事后陷入复杂的释放与空虚。",
+      "beats": [
+        "程虎借上厕所与苏杭在卫生间暗中互动，苏杭送水果时细节露馅",
+        "柳永暗中观察并在客厅偷拍到实证，怒火与报复欲爆发",
+        "柳永登门接近王晓，出示照片施压",
+        "第一次与第二次报复过程（按大纲与玩法库细节展开，兼顾心理挣扎）",
+        "结尾留下情绪余波与空虚感"
+      ],
+      "target_words": 4500
+    },
+    "4": {
+      "title": "第四章：父子和解，同艹同学妹",
+      "rating": "nsfw",
+      "pov": "柳永",
+      "outline_ref": "planning/大纲.md#第四章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#头部", "worldbuilding/knowledge/玩法.md#四肢"],
+      "summary": "父子摊牌后陷入僵局，柳建国试图向柳永缓和关系。两人在面对程雅的共同经历中打破隔阂，在协作与交流中达成微妙的父子默契。",
+      "beats": [
+        "父子因宾馆事件产生对峙与愧疚、愤怒交织的心理博弈",
+        "柳建国主动示好并约谈，程雅再次出现成为关系转折点",
+        "父子与程雅的共同互动（落实大纲四组核心动作与谈心桥段）",
+        "父子关系显著缓和，但家庭内部暗流未消"
+      ],
+      "target_words": 4000
+    },
+    "5": {
+      "title": "第五章：改善家庭关系，父子艹妈",
+      "rating": "nsfw",
+      "pov": "柳永",
+      "outline_ref": "planning/大纲.md#第五章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#姿势", "worldbuilding/knowledge/玩法.md#躯干"],
+      "summary": "父子缓和后尝试修复与苏杭的关系。在一次居家独处契机中，父母先解开心结，随后母子突破界限，最终形成一家三口的亲密共处，家庭凝聚力以扭曲而紧密的方式重建。",
+      "beats": [
+        "柳家气氛回暖，苏杭在困惑与期待间试探父子态度",
+        "柳建国与苏杭先行破冰互动",
+        "柳永与苏杭的关系突破与情感确认",
+        "父子与苏杭的三人协作阶段（按大纲节奏推进）",
+        "三口之家暂时紧密，但程家线仍待处理"
+      ],
+      "target_words": 4000
+    },
+    "6": {
+      "title": "第六章：柳永和同学和解，艹同学妈",
+      "rating": "nsfw",
+      "pov": "柳永 / 程虎",
+      "outline_ref": "planning/大纲.md#第六章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#姿势", "worldbuilding/knowledge/玩法.md#头部", "worldbuilding/knowledge/玩法.md#四肢"],
+      "summary": "柳永与程虎的暗战升级后，通过情绪疏导与当面碰撞逐步转向和解。经历第一次撞破冲突与第二次居家共同互动后，两人在王晓面前形成新的默契。",
+      "beats": [
+        "柳永与程虎的紧张对峙与情绪疏导铺垫",
+        "第一次：柳永先到程家与王晓互动，程虎归来假装不知并驱赶柳永后接手",
+        "第二次：程虎居家日常享受（落实大纲晨间与做饭用餐细节）",
+        "柳永再度登门，两人由敌对转为协作，共同与王晓互动",
+        "两人理解加深，为后续两家联动铺路"
+      ],
+      "target_words": 4500
+    },
+    "7": {
+      "title": "第七章：柳永和同学艹妈",
+      "rating": "nsfw",
+      "pov": "柳永",
+      "outline_ref": "planning/大纲.md#第七章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#姿势", "worldbuilding/knowledge/玩法.md#四肢"],
+      "summary": "两家借聚会名义走动，柳永与程虎默契配合，分房间与各自对象互动，并在做饭与餐桌下穿插隐蔽挑逗，两人关系更进一步。",
+      "beats": [
+        "两家聚会开场，表面家常寒暄下的暗流涌动",
+        "不同房间同步展开（卫生间与卧室双线呼应）",
+        "厨房做饭时的偷摸试探",
+        "餐桌下的隐蔽互动与眼神交锋",
+        "聚会结束，关系升温并引出更进一步的试探"
+      ],
+      "target_words": 4000
+    },
+    "8": {
+      "title": "第八章：和同学换母乱交",
+      "rating": "nsfw",
+      "pov": "柳永",
+      "outline_ref": "planning/大纲.md#第八章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#动作", "worldbuilding/knowledge/玩法.md#姿势", "worldbuilding/knowledge/玩法.md#头部"],
+      "summary": "柳永与程虎的关系升级，在一次私密家庭活动中正式展开互换与竞技玩法，包括行走、竞赛、烹饪、着装反差双人舞与指导环节。",
+      "beats": [
+        "家庭活动筹备，双方既兴奋又紧张的边界试探",
+        "边走边互动与互换竞赛、爬行比赛",
+        "同步做饭与特制料理环节",
+        "双人拉丁舞（两组衣着反差设定）与指导环节",
+        "边界彻底打破，同时也埋下被长辈撞破的隐患"
+      ],
+      "target_words": 4500
+    },
+    "9": {
+      "title": "第九章：关系暴露，父子艹同学母女",
+      "rating": "nsfw",
+      "pov": "柳永",
+      "outline_ref": "planning/大纲.md#第九章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#姿势", "worldbuilding/knowledge/玩法.md#动作"],
+      "summary": "柳永与程虎的秘密终究暴露，双方家庭成员知晓真相。冲突并未走向决裂，反而在摊牌后由柳建国与柳永父子共同面对王晓、程雅母女，形成新的平衡。",
+      "beats": [
+        "秘密暴露瞬间的震惊、质问与情绪爆发",
+        "摊牌与情绪转折，柳建国介入主导局面",
+        "柳建国与王晓、程雅母女互动",
+        "父子展开针对母女的互动竞赛",
+        "事后表面达成某种谅解，但父子与程虎间仍有芥蒂"
+      ],
+      "target_words": 4000
+    },
+    "10": {
+      "title": "第十章：为父缓和关系，柳永和同学艹同学妹",
+      "rating": "nsfw",
+      "pov": "柳永",
+      "outline_ref": "planning/大纲.md#第十章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#姿势", "worldbuilding/knowledge/玩法.md#躯干"],
+      "summary": "父子因程虎及此前风波再次出现微妙裂痕。柳永与程虎借与程雅的共同相处化解彼此心结，也间接替柳建国缓和了两家的紧张气氛。",
+      "beats": [
+        "第九章余波导致父子与程虎之间气氛紧绷",
+        "柳永主动找程虎沟通，程雅成为润滑剂",
+        "柳永与程虎共同与程雅展开互动（按大纲三组核心环节）",
+        "浴室收尾与坦诚对话，为全员和解铺平道路"
+      ],
+      "target_words": 4000
+    },
+    "11": {
+      "title": "第十一章：全部和解，六人乱交",
+      "rating": "nsfw",
+      "pov": "柳永",
+      "outline_ref": "planning/大纲.md#第十一章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#动作", "worldbuilding/knowledge/玩法.md#姿势", "worldbuilding/knowledge/玩法.md#服装"],
+      "summary": "柳家三口与程家母子三人彻底摊开所有隔阂，在一场六人家庭聚会中通过舞蹈、竞赛、日常协作与专项训练达成全面融合。",
+      "beats": [
+        "六人齐聚，前期微妙紧张与彼此试探",
+        "着装反差共舞破冰与分组竞赛",
+        "厨房与餐桌的日常化亲密协作",
+        "柔韧训练与服从调教环节",
+        "六人格局正式确立，进入新阶段"
+      ],
+      "target_words": 4500
+    },
+    "12": {
+      "title": "第十二章：柳永觉醒超能力，浓缩大便和尿液的废弃物排掉，然后剩余的部分让吃掉",
+      "rating": "nsfw",
+      "pov": "柳永",
+      "outline_ref": "planning/大纲.md#第十二章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#头部", "worldbuilding/knowledge/玩法.md#躯干"],
+      "summary": "柳永偶然觉醒特殊体质能力，可将自身排泄物中的有害废弃部分剥离并留存高能精华。三名女性共享后亦获得对应增益，晨间仪式与新玩法由此建立。",
+      "beats": [
+        "柳永身体异变与超能力觉醒的偶然契机与心理冲击",
+        "测试并验证晨间特殊处理机制",
+        "苏杭、王晓、程雅分食并察觉体质与状态获得显著增益",
+        "早餐环节与进阶多人联动玩法（按大纲展开）",
+        "能力觉醒带来体能变化与后续未知变数"
+      ],
+      "target_words": 4500
+    },
+    "13": {
+      "title": "第十三章：校园家庭生活，体质逐渐变强",
+      "rating": "nsfw",
+      "pov": "柳永",
+      "outline_ref": "planning/大纲.md#第十三章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#动作", "worldbuilding/knowledge/玩法.md#姿势", "worldbuilding/knowledge/玩法.md#服装"],
+      "summary": "柳永在六人家庭与大学校园间切换生活，体质持续强化。居家延续晨间与学习辅导玩法；校园中凭借变化后的气场与手段拉大学语文/文学课女老师入局，在教室展开衣着反差互动。",
+      "beats": [
+        "居家晨间仪式、早餐协作与全裸辅导功课、服从训练",
+        "返回大学校园，柳永体能与气场显著变化",
+        "接触并逐步拉大学女老师下水",
+        "空教室内的阶梯式互动（衣着反差两组场景）",
+        "校园与家庭双线并行，暗伏程家外部危机"
+      ],
+      "target_words": 4500
+    },
+    "14": {
+      "title": "第十四章：同学爸爸回来，同学妈妈逆来顺受",
+      "rating": "nsfw",
+      "pov": "柳永 / 王晓",
+      "outline_ref": "planning/大纲.md#第十四章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#姿势", "worldbuilding/knowledge/玩法.md#动作"],
+      "summary": "欠债跑路的程伦突然返家，打破两家平静。王晓迫于旧日习惯逆来顺受并遭程伦粗暴对待；柳永强势介入，当着程伦的面夺回主导权，令程伦彻底受挫。",
+      "beats": [
+        "程伦突然回归，程家气氛骤冷，债务阴影重现",
+        "王晓隐忍顺从，遭程伦粗暴对待的压抑戏份",
+        "柳永与程虎察觉异常并强势介入",
+        "当着程伦的面实施反制与羞辱（绿母核心桥段）",
+        "程伦表面蛰伏，但追债黑帮已顺藤摸瓜找上门"
+      ],
+      "target_words": 4000
+    },
+    "15": {
+      "title": "第十五章：黑帮追债，超能力让同学父雌堕",
+      "rating": "nsfw",
+      "pov": "柳永",
+      "outline_ref": "planning/大纲.md#第十五章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#动作", "worldbuilding/knowledge/玩法.md#躯干"],
+      "summary": "黑帮因程伦旧债登门逼债，两家陷入危机。柳永运用超能力与强化体质震慑并驯化程伦，使其彻底转变态度并服从安排，随后决定主动出击直捣黑帮据点。",
+      "beats": [
+        "黑帮成员上门逼债，制造现实压迫与家庭恐慌",
+        "程伦试图推诿逃避，激怒众人",
+        "柳永动用超能力对程伦进行彻底改造与驯服（雌堕核心桥段）",
+        "击退前来探路的追债打手，查明幕后女老大据点",
+        "柳永决定主动杀入黑帮彻底免债"
+      ],
+      "target_words": 4000
+    },
+    "16": {
+      "title": "第十六章：杀入黑帮，艹服女老大，免债",
+      "rating": "nsfw",
+      "pov": "柳永",
+      "outline_ref": "planning/大纲.md#第十六章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#动作", "worldbuilding/knowledge/玩法.md#姿势", "worldbuilding/knowledge/玩法.md#头部", "worldbuilding/knowledge/玩法.md#四肢"],
+      "summary": "柳永凭强化体质孤身杀入黑帮据点，压制女老大红姐。通过高强度服从调教、水责与体能压制令其彻底臣服并当场免除程家全部债务。",
+      "beats": [
+        "潜入/硬闯黑帮据点，与女老大红姐正面交锋",
+        "制服红姐后展开土下座、磕头与服从调教",
+        "进阶高压玩法（深喉灌水、踩手、骑马、鞭打运动等，结合大纲与玩法库）",
+        "红姐彻底臣服并签字免债",
+        "债务危机解除，红姐成为新的潜在势力线索"
+      ],
+      "target_words": 4500
+    },
+    "17": {
+      "title": "第十七章：六人共同生活",
+      "rating": "nsfw",
+      "pov": "柳永",
+      "outline_ref": "planning/大纲.md#第十七章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#四肢", "worldbuilding/knowledge/玩法.md#服装", "worldbuilding/knowledge/玩法.md#头部"],
+      "summary": "债务了结后，柳家与程家六人正式同居。全章密集呈现高度日常化又极尽花样的六人共同生活、竞赛、调教日及鞋袜皮衣透明装等专项玩法。",
+      "beats": [
+        "六人同居新生活起居：做饭、刷牙、用餐、沐浴、娱乐全线融入亲密互动",
+        "晨间仪式与日常趣味竞赛",
+        "调教日专项玩法：过膝袜/高跟鞋/透明防水台/靴子/皮衣与透明装等（严格取自大纲与玩法库）",
+        "一字马、追逐战与三人同框高潮收尾",
+        "六人默契空前，萌生向更广阔圈子拓展的想法"
+      ],
+      "target_words": 4500
+    },
+    "18": {
+      "title": "第十八章：乱伦俱乐部",
+      "rating": "nsfw",
+      "pov": "柳永",
+      "outline_ref": "planning/大纲.md#第十八章",
+      "knowledge_refs": ["worldbuilding/knowledge/玩法.md#动作", "worldbuilding/knowledge/玩法.md#姿势", "worldbuilding/knowledge/玩法.md#服装"],
+      "summary": "六人共同生活稳固后，结合此前收服的红姐人脉与自身独特模式，筹备并开启专属隐秘沙龙/乱伦俱乐部，将第一卷的家庭闭环推向更大舞台。",
+      "beats": [
+        "六人商议未来生活与外部人脉（衔接红姐与校园老师等已有线索）",
+        "确立隐秘俱乐部规则、分工与私密场地布置",
+        "俱乐部首次试运营/内部主题夜，融合玩法库中的指令切换、着装反差与多人互动",
+        "六人核心凝聚力与新成员/客人的初现端倪",
+        "第一卷高潮收束，留下后续篇章的开放钩子"
+      ],
+      "target_words": 4500
+    }
+  }
 }

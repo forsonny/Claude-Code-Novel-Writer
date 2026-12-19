@@ -1,4 +1,37 @@
 {
-  "protagonist": {"knows": [], "believes": [], "relationships": {}},
-  "characters_created": []
+  "canonical_rules": {
+    "all_characters_adult": true,
+    "omit_ages_in_prose": true,
+    "identity_by_relationship_only": true
+  },
+  "protagonist": {
+    "name": "柳永",
+    "role": "柳建国与苏杭之子，程虎的发小与同学",
+    "knows": [
+      "父母冷战持续小半年，周五晚爆发激烈争吵，柳建国借口加班离家",
+      "柳建国在如庭宾馆512房与程雅私会并给予装有现金的信封，且非首次见面",
+      "程虎当晚提橘子来柳家，主动留下安慰苏杭并陪其看电视"
+    ],
+    "believes": [
+      "尚不确定程虎是否知晓程雅与柳建国的关系",
+      "尚未察觉程虎与苏杭之间已存在私下越界关系"
+    ],
+    "relationships": {
+      "柳建国": "父亲，因宾馆撞破一事产生强烈震惊、隔阂与复杂抵触",
+      "苏杭": "母亲，正处于情绪脆弱期，依赖程虎陪伴倾诉",
+      "程虎": "发小与同学，目前表面仍维持正常信任，但柳永内心因程雅一事产生微妙顾忌",
+      "程雅": "程虎之妹，白日安静寡言，私下与柳建国在宾馆存在援交/亲密往来",
+      "王晓": "程虎与程雅之母，独自支撑拮据家计",
+      "程伦": "程虎与程雅之父，欠债外逃"
+    }
+  },
+  "characters_created": [
+    {"name": "柳永", "relation": "主角，柳家独子", "adult": true},
+    {"name": "柳建国", "relation": "柳永之父，苏杭之夫", "adult": true},
+    {"name": "苏杭", "relation": "柳永之母，柳建国之妻", "adult": true},
+    {"name": "程虎", "relation": "柳永发小/同学，王晓之子，程雅之兄", "adult": true},
+    {"name": "程雅", "relation": "程虎之妹，王晓之女", "adult": true},
+    {"name": "王晓", "relation": "程虎与程雅之母，程伦之妻", "adult": true},
+    {"name": "程伦", "relation": "程虎与程雅之父，欠债外逃", "adult": true}
+  ]
 }

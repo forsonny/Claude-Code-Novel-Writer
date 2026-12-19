@@ -1,0 +1,17 @@
+{
+  "chapters": {
+    "chapter_1": {
+      "timestamp": "2026-12-19T05:39:19.577704Z",
+      "path": "manuscript/chapters/chapter-1.md",
+      "word_count": 591,
+      "paragraph_count": 85,
+      "avg_paragraph_words": 7.0,
+      "max_paragraph_words": 21,
+      "dialogue_share": 0.144,
+      "warnings": [
+        "Chapter is very short for a full draft; confirm that it is intentionally brief."
+      ],
+      "note": "Mechanical signals only. These values do not measure literary quality."
+    }
+  }
+}

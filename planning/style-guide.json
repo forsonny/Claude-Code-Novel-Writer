@@ -1,15 +1,17 @@
 {
   "voice": "third_person_limited",
-  "tense": "past",
-  "pov_character": "protagonist",
-  "tone": "grounded, immediate prose",
+  "language": "zh-CN",
+  "pov_character": "柳永（必要场景可切至程虎、柳建国或王晓视角）",
+  "tone": "现代都市成人向长篇小说，注重场景画面感、心理拉扯、自然对话与高密度感官及玩法展开",
+  "mandatory_craft_guide": "worldbuilding/knowledge/写法.md",
   "style_notes": [
-    "spare, efficient language",
-    "avoid overly ornate metaphors", 
-    "character-driven tension",
-    "natural dialogue",
-    "understated emotion"
+    "杜绝第一人称与第三人称混用",
+    "禁止在正文中出现角色具体年龄或未成年标签，只保留人物关系",
+    "避免空洞总结、说教旁白与机械重复的 AI 腔",
+    "严格执行 worldbuilding/knowledge/写法.md 的展开深度：核心玩法段必须按五步法写透，禁止三两句概括带过",
+    "动作与玩法设计严格取材于 planning/大纲.md 与 worldbuilding/knowledge/玩法.md，注重物理施力点、多维感官交替、称呼与心理反差",
+    "严格保持前后章的时间线、人物知情范围与物品线索连贯"
   ],
-  "chapter_target_words": 3000,
+  "chapter_target_words": 5500,
   "scene_break_marker": "***"
 }
