@@ -68,6 +68,8 @@ When delegating:
 
 Pi compatibility does not require a third-party subagent extension. Pi can execute the canonical role directly.
 
+For cross-model orchestration via Paseo (for example, keeping planning and continuity on the coordinator while delegating adult-content or style-specific `chapter-writer` tasks to `pi` profiles), the coordinator should read and follow `.agents/skills/novel-paseo-orchestration/SKILL.md`. Delegated drafting subagents execute their assigned role directly and do not invoke Paseo orchestration recursively.
+
 ## Shared project skills
 
 Canonical skills live in `.agents/skills/`:
