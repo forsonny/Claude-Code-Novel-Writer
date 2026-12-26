@@ -13,4 +13,4 @@ Claude Code-specific resources:
 
 Use the `Agent` tool with the exact specialist names in `AGENTS.md`. When a Claude skill is invoked, read and follow its canonical `.agents/skills/` workflow.
 
-The `chapter-writer` `SubagentStop` hook runs chapter maintenance. If tracking still looks stale, run `./sync-state.sh` directly.
+If tracking looks stale, run `./sync-state.sh`.

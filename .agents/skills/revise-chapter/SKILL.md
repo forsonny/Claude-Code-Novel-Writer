@@ -7,13 +7,10 @@ description: Substantively revise a specified chapter for structure, prose, char
 
 Use the chapter number and revision goal supplied with the invocation.
 
-1. Resolve the repository root and read the current chapter, its outline beat, adjacent chapters, and relevant canon.
-2. Identify whether the requested change is structural, prose-level, character-level, continuity-related, or a combination.
-3. For continuity-heavy work, read `.agents/roles/continuity-editor.md` and perform or delegate a focused audit first.
-4. Read `.agents/roles/chapter-writer.md`.
-5. If the harness exposes a named `chapter-writer` specialist, delegate the bounded prose revision to it. Otherwise perform that role directly.
-6. Preserve good existing material. Do not rewrite the whole chapter merely to normalize style.
-7. Run `automation/quality-check.sh <chapter-path>` for mechanical signals.
-8. Run `./sync-state.sh`.
-9. Recheck any continuity affected by substantive changes.
-10. Report the revision's story effects and any downstream chapters or planning files that may need adjustment.
+1. Run `python3 automation/chapter_state.py start N --revise`, then read `planning/chapter-context.md`. It includes the current text, and a copy of the chapter is saved in `backups/chapters/`. If it says `RECORDS NEEDED`, write those first (see `AGENTS.md`).
+2. Identify whether the change is structural, prose-level, character-level, continuity-related, or a combination. Read the following chapter only if the change could affect it.
+3. Make targeted edits. Preserve good existing material, and do not rewrite the whole chapter merely to normalize style.
+4. Update `planning/chapter-notes/chapter-N.md` wherever facts changed.
+5. Run `python3 automation/chapter_state.py finish N`.
+6. If facts changed and later chapters exist, search `planning/continuity.md` for the names involved and report which chapters are affected.
+7. Report briefly: what changed, its story effects, and where the previous version is saved.

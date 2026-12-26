@@ -134,13 +134,14 @@ Project skills and prompt templates load after the project is trusted.
 
 ## Shared roles
 
-Seven canonical roles live under `.agents/roles/`:
+Eight canonical roles live under `.agents/roles/`:
 
 - `chapter-writer`
 - `plot-architect`
 - `character-developer`
 - `worldbuilder`
 - `continuity-editor`
+- `continuity-recorder`
 - `smart-planner`
 - `error-recovery`
 
@@ -148,12 +149,13 @@ Claude Code and Codex expose these as native named specialists. Pi follows the s
 
 ## Shared skills
 
-Five canonical skills live under `.agents/skills/`:
+Six canonical skills live under `.agents/skills/`:
 
 - `plan-novel`
 - `write-chapter`
 - `continuity-pass`
 - `revise-chapter`
+- `humanize-chapter`
 - `finalize-manuscript`
 
 Codex and Pi discover this shared location natively. Claude slash commands are thin adapters that load the same workflow files.

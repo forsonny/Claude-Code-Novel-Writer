@@ -18,22 +18,10 @@ chapter_num="$(basename "$latest_chapter" | grep -oE '[0-9]+' | head -n 1)"
 chapter_num=$((10#$chapter_num))
 word_count="$(wc -w < "$latest_chapter" | tr -d ' ')"
 
-mkdir -p planning automation
-
-if [[ "$word_count" -ge 3000 ]]; then
-  printf '%s chapter=%s words=%s file=%s\n' \
-    "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
-    "$chapter_num" \
-    "$word_count" \
-    "$latest_chapter" >> automation/completions.log
-
-  if (( chapter_num % 3 == 0 )); then
-    printf 'Review continuity across chapters %d-%d.\n' \
-      "$((chapter_num - 2))" "$chapter_num" > planning/continuity-flag.txt
-  fi
-
-  if (( chapter_num % 5 == 0 )); then
-    printf 'Review pacing and plan after chapter %d.\n' \
-      "$chapter_num" > planning/planning-flag.txt
-  fi
-fi
+# Review reminders are set and cleared by sync-state.sh, so they also work when
+# a chapter was written without a subagent.
+printf '%s chapter=%s words=%s file=%s\n' \
+  "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+  "$chapter_num" \
+  "$word_count" \
+  "$latest_chapter" >> automation/completions.log

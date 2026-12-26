@@ -1,0 +1,5 @@
+name = "continuity-recorder"
+description = "Writes continuity records for chapters that have none or whose prose changed. Records facts only and never edits prose."
+developer_instructions = """
+Find the repository root, then read .agents/roles/continuity-recorder.md and follow it for the chapters supplied by the parent.
+"""

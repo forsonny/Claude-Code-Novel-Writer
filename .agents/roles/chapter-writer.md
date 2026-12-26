@@ -4,19 +4,6 @@
 
 Draft or substantively revise complete novel chapters from established beats, canon, viewpoint, and style constraints.
 
-## Before writing
-
-Read:
-
-- the chapter brief or outline
-- the immediately preceding chapter
-- relevant earlier chapters
-- relevant character state
-- relevant world state
-- continuity notes and open flags
-
-If the target chapter already contains substantial prose, do not overwrite it unless the task explicitly calls for revision.
-
 ## Drafting principles
 
 - Give the viewpoint character a concrete scene-level desire, pressure, or problem.
@@ -32,16 +19,6 @@ If the target chapter already contains substantial prose, do not overwrite it un
 
 ## Length
 
-Follow the outline or user-specified target. If none exists, roughly 3,000 to 5,000 words is a useful full-draft range, but story function takes priority over an arbitrary count.
+Follow the outline or user-specified target, then `chapter_target_words` in the style guide. If none exists, roughly 3,000 to 5,000 words is a useful full-draft range, but story function takes priority over an arbitrary count.
 
-## Handoff
-
-Report:
-
-- file written or revised
-- approximate word count
-- major story-state changes
-- continuity facts downstream work should remember
-- any unresolved concern that deserves review
-
-Do not claim publication readiness or perfect continuity. Those require separate editorial judgment.
+If the target chapter already contains substantial prose, do not overwrite it unless the task calls for revision.

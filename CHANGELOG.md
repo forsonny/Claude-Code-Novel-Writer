@@ -1,5 +1,21 @@
 # Changelog
 
+## Unreleased
+
+- Added `humanize-chapter`, which applies [Humanizer](https://github.com/blader/humanizer) 5.0.2 (MIT, bundled unmodified) with rules for fiction. New drafts are checked against a one-page version of it.
+- Added scripts for repeated checks: `find` for passages, `report` for the whole book, and warnings about stock habits and phrases overused across chapters.
+- Added token-saving reminders for the user: what to do next, when to use `/clear` or `/compact`, and when to combine revision requests.
+- Added a script that scans all prose for contradicting eye and hair color, age, injured side, handedness, and misspelled names, even when nobody recorded them.
+- Reduced token use: `start` gathers everything a chapter needs into one file, `finish` does all the bookkeeping, each fact is written once, and `AGENTS.md` is about half its old length.
+- Added continuity records: one short list of facts per chapter, built by script into `planning/continuity.md`. Drafting and continuity checks read the facts instead of the book.
+- Added the `continuity-recorder` specialist for chapters whose record is missing or older than the prose.
+- Chapters now count as complete at their own target length, or when marked, instead of at a fixed 3,000 words.
+- Claude Code now saves a copy before a chapter changes and asks before a full overwrite.
+- `write-chapter` now reads the style guide, and rereads and corrects its draft once.
+- `plan-novel` now asks about missing essentials and replaces placeholder settings.
+- Review reminders now work without a subagent, and clear once the review is recorded.
+- Title and target length changes in the outline now reach the tracking files.
+
 ## 4.1.0 - 2026-08-21
 
 ### Shared multi-harness core

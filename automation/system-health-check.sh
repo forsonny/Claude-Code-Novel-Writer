@@ -30,6 +30,7 @@ roles = [
     "worldbuilder",
     "character-developer",
     "continuity-editor",
+    "continuity-recorder",
     "smart-planner",
     "error-recovery",
 ]
@@ -38,6 +39,7 @@ skills = [
     "write-chapter",
     "continuity-pass",
     "revise-chapter",
+    "humanize-chapter",
     "finalize-manuscript",
 ]
 
@@ -50,6 +52,10 @@ required_files = [
     ".codex/hooks.json",
     "sync-state.sh",
     "automation/quality-check.sh",
+    "automation/chapter_state.py",
+    "automation/prose_scan.py",
+    "automation/tips.py",
+    "automation/details.py",
     "automation/codex-chapter-completed.sh",
 ]
 
@@ -83,6 +89,8 @@ for rel in [
     ".codex/hooks.json",
     "planning/plot-progress.json",
     "planning/chapter-status.json",
+    "planning/novel-outline.json",
+    "planning/style-guide.json",
 ]:
     path = Path(rel)
     if not path.exists():

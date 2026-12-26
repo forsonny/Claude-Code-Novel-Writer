@@ -64,7 +64,8 @@ if [ ${#chapter_numbers[@]} -gt 0 ]; then
     for (( i=1; i<=max_chapter; i++ )); do
         if [ -n "${chapter_numbers[$i]}" ]; then
             words=$(wc -w < "${chapter_numbers[$i]}" 2>/dev/null || echo "0")
-            if [ $words -ge 3000 ]; then
+            status=$(python3 -c 'import json,sys; print(json.load(open("planning/chapter-status.json")).get("chapter_"+sys.argv[1],{}).get("status",""))' "$i" 2>/dev/null || true)
+            if [ "$status" = "complete" ]; then
                 echo "   ✅ Chapter $i: Complete ($words words)"
             elif [ $words -ge 500 ]; then
                 echo "   🔄 Chapter $i: In progress ($words words)"

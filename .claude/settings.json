@@ -8,6 +8,21 @@
           {
             "type": "command",
             "command": "${CLAUDE_PROJECT_DIR}/automation/session-init.sh"
+          },
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/automation/chapter_state.py\" tip-hook session"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/automation/chapter_state.py\" guard"
           }
         ]
       }
@@ -19,6 +34,16 @@
           {
             "type": "command",
             "command": "${CLAUDE_PROJECT_DIR}/automation/chapter-completed.sh"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/automation/chapter_state.py\" tip-hook stop"
           }
         ]
       }
