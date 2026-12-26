@@ -17,6 +17,7 @@ roles=(
   worldbuilder
   character-developer
   continuity-editor
+  continuity-recorder
   smart-planner
   error-recovery
 )
@@ -25,6 +26,7 @@ skills=(
   write-chapter
   continuity-pass
   revise-chapter
+  humanize-chapter
   finalize-manuscript
 )
 
@@ -44,6 +46,11 @@ required_files=(
   "automation/session-summary.sh"
   "automation/system-health-check.sh"
   "automation/dashboard.py"
+  "automation/chapter_state.py"
+  "automation/prose_scan.py"
+  "automation/tips.py"
+  "automation/details.py"
+  ".agents/vendor/humanizer/SKILL.md"
 )
 for file in "${required_files[@]}"; do
   if [[ -f "$file" ]]; then pass "$file exists"; else fail "$file missing"; fi
@@ -109,10 +116,10 @@ for script in "${scripts_to_check[@]}"; do
   fi
 done
 
-if python3 -m py_compile automation/dashboard.py >/dev/null 2>&1; then
-  pass "dashboard Python syntax"
+if python3 -m py_compile automation/dashboard.py automation/chapter_state.py automation/prose_scan.py automation/tips.py automation/details.py >/dev/null 2>&1; then
+  pass "Python script syntax"
 else
-  fail "dashboard Python syntax"
+  fail "Python script syntax"
 fi
 
 for json_file in .claude/settings.json .codex/hooks.json; do

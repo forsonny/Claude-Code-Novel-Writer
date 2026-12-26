@@ -33,6 +33,10 @@ print(f"- total manuscript words: {progress.get('total_words', 0)}")
 print(f"- current chapter: {progress.get('current_chapter', 1)}")
 print(f"- chapter status: {progress.get('chapter_status', 'not_started')}")
 
+notes_needed = progress.get("records_needed") or []
+if notes_needed:
+    print(f"- continuity records missing or out of date for chapters: {', '.join(map(str, notes_needed))}")
+
 continuity = Path("planning/continuity-flag.txt")
 planning = Path("planning/planning-flag.txt")
 if continuity.exists():

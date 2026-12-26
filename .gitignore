@@ -46,3 +46,8 @@ planning/system-health.json
 
 # Claude Code project configuration is intentionally tracked.
 !.claude/
+
+# Generated chapter context
+planning/chapter-context.md
+planning/continuity-check.md
+planning/pending-tip.txt

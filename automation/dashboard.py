@@ -5,12 +5,10 @@ from __future__ import annotations
 
 import argparse
 import json
-import re
+import subprocess
+import sys
 import time
 from pathlib import Path
-
-
-CHAPTER_RE = re.compile(r"chapter-(\d+)\.md$")
 
 
 def load_json(path: Path) -> dict:
@@ -21,29 +19,21 @@ def load_json(path: Path) -> dict:
 
 
 def scan_chapters(root: Path) -> list[dict]:
-    rows = []
-    for path in (root / "manuscript" / "chapters").glob("chapter-*.md"):
-        match = CHAPTER_RE.search(path.name)
-        if not match:
-            continue
-        words = len(path.read_text(encoding="utf-8", errors="replace").split())
-        status = "complete" if words >= 3000 else "in_progress" if words >= 500 else "minimal"
-        rows.append(
-            {
-                "number": int(match.group(1)),
-                "path": path,
-                "words": words,
-                "status": status,
-            }
-        )
-    return sorted(rows, key=lambda row: row["number"])
+    """Refresh tracking, then read chapter status from it."""
+    script = root / "automation" / "chapter_state.py"
+    subprocess.run([sys.executable, str(script), "sync", "--quiet"], check=True)
+    status = load_json(root / "planning" / "chapter-status.json")
+    return [
+        {**row, "number": int(key.split("_")[1]), "path": Path(row["path"])}
+        for key, row in status.items()
+    ]
 
 
 def render(root: Path) -> None:
+    chapters = scan_chapters(root)
     progress = load_json(root / "planning" / "plot-progress.json")
     health = load_json(root / "planning" / "system-health.json")
     quality = load_json(root / "planning" / "quality-metrics.json")
-    chapters = scan_chapters(root)
 
     total_words = sum(row["words"] for row in chapters)
     target_words = int(progress.get("target_words") or 90000)
@@ -67,7 +57,7 @@ def render(root: Path) -> None:
         print("No chapter files yet.")
     for row in chapters:
         icon = {"complete": "✓", "in_progress": "~", "minimal": "·"}[row["status"]]
-        print(f"{icon} {row['number']:>3}  {row['words']:>6,} words  {row['status']:<11}  {row['path'].name}")
+        print(f"{icon} {row['number']:>3}  {row['words']:>6,} / {row['target_words']:,} words  {row['status']:<11}  {row['path'].name}")
 
     warnings = []
     metrics = quality.get("chapters", {})

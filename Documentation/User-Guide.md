@@ -97,6 +97,8 @@ Pi:          /continuity-pass 4-9
 
 The continuity role checks timeline, knowledge, physical state, names, world rules, setups, and payoffs. It reports findings before editing unless fixes were requested.
 
+It reads the recorded facts in `planning/continuity.md` rather than the chapters, and opens a passage only to confirm a suspected problem. A script also scans the full text of every chapter for eye and hair color, age, injured side, handedness, and misspelled names, whether or not anyone recorded them. Other unrecorded details can still be missed, so before a major reveal or the final draft, ask for a full check: `/continuity-pass 4-9 full`.
+
 ## 6. Revise a chapter
 
 ```text
@@ -106,6 +108,16 @@ Pi:          /revise-chapter 7 tighten the midpoint confrontation
 ```
 
 The shared workflow distinguishes structural, prose, character, pacing, and continuity problems before editing.
+
+### Remove AI-sounding habits
+
+```text
+Claude Code: /humanize-chapter 7
+Codex:       $humanize-chapter 7
+Pi:          /humanize-chapter 7
+```
+
+`write-chapter` already checks new drafts against a one-page version. This command is the thorough pass, and uses more tokens. It works best with a page or more of your own prose saved as `planning/voice-sample.md` and named in the style guide as `"voice_sample": "planning/voice-sample.md"`.
 
 ## 7. Finalize a manuscript
 
@@ -131,7 +143,38 @@ If tracking looks wrong:
 
 The command regenerates `planning/chapter-status.json` and updates `planning/plot-progress.json` from actual chapter files.
 
+It also lists chapters whose continuity records are missing or out of date, and sets or clears review reminders.
+
+A chapter is complete when it reaches its target length: `target_words` in the outline, then `chapter_target_words` in the style guide, then 3,000. To decide yourself:
+
+```bash
+python3 automation/chapter_state.py mark 7 complete   # finished, though short
+python3 automation/chapter_state.py mark 7 draft      # long, but not finished
+python3 automation/chapter_state.py mark 7 auto       # go back to word count
+```
+
+### Restoring an earlier version
+
+Copies are saved in `backups/chapters/chapter-N/`, named by UTC time. To restore one, copy it over `manuscript/chapters/chapter-N.md`. Claude Code saves them automatically before its Write and Edit tools touch a chapter, and asks before replacing one of 500 words or more. Changes made through shell commands are not covered. In Codex and Pi, the revision workflow saves a copy as one of its steps.
+
+### Using fewer tokens
+
+- Follow the `Token tip` reminders. Claude Code shows them when a session starts, when a chapter or review is finished, and when the conversation gets long. In Codex and Pi, the agent passes on the ones about finished work. Turn them off with `python3 automation/chapter_state.py tips off`.
+- Start a fresh session (`/clear` in Claude Code) after each chapter. Everything needed is in files.
+- Ask for specific edits instead of full rewrites.
+- Check continuity over a range, such as `4-6`.
+- To see what the agent will read for a chapter: `python3 automation/chapter_state.py start 7` and open `planning/chapter-context.md`
+
+### Upgrading a novel in progress
+
+The first sync lists every drafted chapter as needing a record. Ask the agent to "write the missing continuity records" before drafting more.
+
 ## 9. Diagnostics
+
+```bash
+python3 automation/chapter_state.py report                # whole-book checklist
+python3 automation/chapter_state.py find "brass key" 4-9  # short passages, no need to open chapters
+```
 
 ```bash
 ./verify-system.sh
@@ -147,6 +190,7 @@ The verification command checks shared roles and skills plus all three harness a
 ### Claude Code
 
 - `SessionStart` loads current workspace state.
+- `PreToolUse` saves a copy of a chapter before it changes and asks before a full overwrite.
 - `SubagentStop` for `chapter-writer` synchronizes and checks the latest chapter.
 - `PreCompact` creates a backup.
 - `SessionEnd` logs manuscript word change.
