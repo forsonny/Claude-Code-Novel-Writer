@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This repository is a long-form fiction workspace for planning, drafting, revising, and maintaining a novel across Claude Code, OpenAI Codex, and Pi.
+This repository is a long-form fiction workspace for planning, drafting, revising, and maintaining a novel across Claude Code, OpenAI Codex, Pi, and the Kettu Bot coordinator.
 
 Preserve the user's creative intent, established voice, and story continuity. Use automation as support, not as proof of literary quality.
 
@@ -11,6 +11,7 @@ Preserve the user's creative intent, established voice, and story continuity. Us
 - Claude Code uses `CLAUDE.md`, `.claude/agents/`, `.claude/skills/`, the project output style, and Claude lifecycle hooks.
 - OpenAI Codex reads this `AGENTS.md`, discovers `.agents/skills/`, loads project agents from `.codex/agents/`, and can run `.codex/hooks.json`.
 - Pi reads this `AGENTS.md`, discovers `.agents/skills/`, and exposes project prompt templates from `.pi/prompts/`.
+- Kettu runs this project through a Bot whose main chat is the **coordinator**. The coordinator delegates bounded work to Kettu work sessions with `start_session` (agent, model, effort, mode); each delegated session reads `AGENTS.md` and its assigned `.agents/roles/<role>.md` itself. See `.agents/skills/novel-kettu-orchestration/SKILL.md`.
 
 The shared source of truth for roles and workflows lives under `.agents/`. Harness-specific directories are adapters.
 
@@ -59,16 +60,19 @@ If the current harness exposes a named specialist or custom subagent, use the ex
 
 If named subagents are unavailable, disabled, or unnecessary, read the matching file in `.agents/roles/` and perform the role directly in the current session.
 
+Role files belong to the delegated agent that executes them. A coordinator (such as the Kettu Bot main chat) does not copy or load other agents' role files into its own workspace; it passes the role file path in the child's prompt, and the child reads and executes that role directly.
+
 When delegating:
 
 - provide a bounded task and exact file scope
 - include the relevant chapter, outline, character, world, and continuity context
 - require a concise handoff with changed files, story-state changes, and unresolved concerns
 - keep creative decisions in the main workflow when they affect the user's intent
+- forbid recursive orchestration: delegated sessions execute their role and do not start nested sessions
 
 Pi compatibility does not require a third-party subagent extension. Pi can execute the canonical role directly.
 
-For cross-model orchestration via Paseo (for example, keeping planning and continuity on the coordinator while delegating adult-content or style-specific `chapter-writer` tasks to `pi` profiles), the coordinator should read and follow `.agents/skills/novel-paseo-orchestration/SKILL.md`. Delegated drafting subagents execute their assigned role directly and do not invoke Paseo orchestration recursively.
+For multi-agent orchestration in Kettu (for example, keeping planning and continuity on the coordinator while delegating adult-content or style-specific `chapter-writer` tasks to uncensored `deepseek` work sessions, or audits to `antigravity` / `claude-code` sessions), the coordinator should read and follow `.agents/skills/novel-kettu-orchestration/SKILL.md`. It covers live agent/model discovery with `list_agents`, `start_session` dispatch, worktree isolation and the delivery card, follow-ups with `send_message`, model handover with `switch_session_agent`, and the depth-1 dispatch limit.
 
 ## Shared project skills
 
@@ -79,12 +83,14 @@ Canonical skills live in `.agents/skills/`:
 - `continuity-pass`
 - `revise-chapter`
 - `finalize-manuscript`
+- `novel-kettu-orchestration` (Kettu multi-agent routing layer)
 
 Harness invocation:
 
 - Claude Code: use the matching slash command, such as `/write-chapter 7`
 - Codex: mention the skill, such as `$write-chapter 7`, or select it through `/skills`
 - Pi: use `/skill:write-chapter 7`, or the shorter project template `/write-chapter 7`
+- Kettu Bot: the coordinator loads the matching skill and delegates to a work session via `start_session`
 
 The Claude and Pi command layers are adapters. The canonical workflow remains the file under `.agents/skills/<name>/SKILL.md`.
 
@@ -180,3 +186,15 @@ python3 -m py_compile automation/dashboard.py
 ```
 
 Use Python `tomllib` to validate `.codex/config.toml` and `.codex/agents/*.toml` when Python 3.11 or newer is available.
+
+## Work Rules
+
+Applies to delegated work sessions and direct executions:
+
+1. Read `AGENTS.md` and the assigned `.agents/roles/<role>.md` before acting. Execute that role directly; do not orchestrate or start nested sessions.
+2. Work only within the bounded task and file scope in the prompt.
+3. Ground-truth order: user instructions > manuscript prose > accepted outline > character/world state > derived metrics. Never rewrite prose to match stale tracking.
+4. Never overwrite substantial existing prose unless the task explicitly asks for revision.
+5. Run `./sync-state.sh --quiet` before drafting or revising; run `automation/quality-check.sh <chapter-path>` after drafting or revising; run `./sync-state.sh` after changing manuscript or planning state. Read-only audit tasks must not write files.
+6. Keep JSON machine-readable; preserve existing formatting and established canon unless authorized.
+7. Commit your changes and report the handoff: files changed, approximate word count, story-state changes, continuity facts, unresolved concerns.

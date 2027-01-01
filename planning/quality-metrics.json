@@ -1,16 +1,164 @@
 {
   "chapters": {
     "chapter_1": {
-      "timestamp": "2026-12-19T07:54:10.721510Z",
+      "timestamp": "2026-12-19T11:15:02.223114Z",
       "path": "manuscript/chapters/chapter-1.md",
-      "word_count": 709,
-      "paragraph_count": 103,
-      "avg_paragraph_words": 6.9,
-      "max_paragraph_words": 30,
-      "dialogue_share": 0.155,
+      "word_count": 752,
+      "paragraph_count": 146,
+      "avg_paragraph_words": 5.2,
+      "max_paragraph_words": 23,
+      "dialogue_share": 0.211,
       "warnings": [
         "Chapter is very short for a full draft; confirm that it is intentionally brief."
       ],
+      "note": "Mechanical signals only. These values do not measure literary quality."
+    },
+    "chapter_2": {
+      "timestamp": "2026-12-19T12:13:19.295233Z",
+      "path": "manuscript/chapters/chapter-2.md",
+      "word_count": 745,
+      "paragraph_count": 31,
+      "avg_paragraph_words": 24.0,
+      "max_paragraph_words": 59,
+      "dialogue_share": 0.23,
+      "warnings": [
+        "Chapter is very short for a full draft; confirm that it is intentionally brief."
+      ],
+      "note": "Mechanical signals only. These values do not measure literary quality."
+    },
+    "chapter_4": {
+      "timestamp": "2026-12-19T16:41:50.610490Z",
+      "path": "manuscript/chapters/chapter-4.md",
+      "word_count": 807,
+      "paragraph_count": 125,
+      "avg_paragraph_words": 6.5,
+      "max_paragraph_words": 20,
+      "dialogue_share": 0.25,
+      "warnings": [
+        "Chapter is very short for a full draft; confirm that it is intentionally brief."
+      ],
+      "note": "Mechanical signals only. These values do not measure literary quality."
+    },
+    "chapter_6": {
+      "timestamp": "2026-12-20T15:30:00.137468Z",
+      "path": "manuscript/chapters/chapter-6.md",
+      "word_count": 1244,
+      "paragraph_count": 35,
+      "avg_paragraph_words": 35.5,
+      "max_paragraph_words": 87,
+      "dialogue_share": 0.243,
+      "warnings": [],
+      "note": "Mechanical signals only. These values do not measure literary quality."
+    },
+    "chapter_8": {
+      "timestamp": "2026-12-20T15:33:24.422801Z",
+      "path": "manuscript/chapters/chapter-8.md",
+      "word_count": 1945,
+      "paragraph_count": 284,
+      "avg_paragraph_words": 6.8,
+      "max_paragraph_words": 23,
+      "dialogue_share": 0.375,
+      "warnings": [],
+      "note": "Mechanical signals only. These values do not measure literary quality."
+    },
+    "chapter_9": {
+      "timestamp": "2026-12-19T18:39:30.189012Z",
+      "path": "manuscript/chapters/chapter-9.md",
+      "word_count": 912,
+      "paragraph_count": 145,
+      "avg_paragraph_words": 6.3,
+      "max_paragraph_words": 24,
+      "dialogue_share": 0.348,
+      "warnings": [
+        "Chapter is very short for a full draft; confirm that it is intentionally brief."
+      ],
+      "note": "Mechanical signals only. These values do not measure literary quality."
+    },
+    "chapter_10": {
+      "timestamp": "2026-12-19T18:56:28.520872Z",
+      "path": "manuscript/chapters/chapter-10.md",
+      "word_count": 917,
+      "paragraph_count": 178,
+      "avg_paragraph_words": 5.2,
+      "max_paragraph_words": 20,
+      "dialogue_share": 0.32,
+      "warnings": [
+        "Chapter is very short for a full draft; confirm that it is intentionally brief."
+      ],
+      "note": "Mechanical signals only. These values do not measure literary quality."
+    },
+    "chapter_11": {
+      "timestamp": "2026-12-20T15:38:24.873933Z",
+      "path": "manuscript/chapters/chapter-11.md",
+      "word_count": 1860,
+      "paragraph_count": 159,
+      "avg_paragraph_words": 11.7,
+      "max_paragraph_words": 37,
+      "dialogue_share": 0.31,
+      "warnings": [],
+      "note": "Mechanical signals only. These values do not measure literary quality."
+    },
+    "chapter_13": {
+      "timestamp": "2026-12-19T20:23:38.772517Z",
+      "path": "manuscript/chapters/chapter-13.md",
+      "word_count": 928,
+      "paragraph_count": 140,
+      "avg_paragraph_words": 6.6,
+      "max_paragraph_words": 17,
+      "dialogue_share": 0.216,
+      "warnings": [
+        "Chapter is very short for a full draft; confirm that it is intentionally brief."
+      ],
+      "note": "Mechanical signals only. These values do not measure literary quality."
+    },
+    "chapter_15": {
+      "timestamp": "2026-12-19T20:54:25.961154Z",
+      "path": "manuscript/chapters/chapter-15.md",
+      "word_count": 763,
+      "paragraph_count": 92,
+      "avg_paragraph_words": 8.3,
+      "max_paragraph_words": 31,
+      "dialogue_share": 0.248,
+      "warnings": [
+        "Chapter is very short for a full draft; confirm that it is intentionally brief."
+      ],
+      "note": "Mechanical signals only. These values do not measure literary quality."
+    },
+    "chapter_16": {
+      "timestamp": "2026-12-19T21:09:50.402050Z",
+      "path": "manuscript/chapters/chapter-16.md",
+      "word_count": 919,
+      "paragraph_count": 79,
+      "avg_paragraph_words": 11.6,
+      "max_paragraph_words": 28,
+      "dialogue_share": 0.234,
+      "warnings": [
+        "Chapter is very short for a full draft; confirm that it is intentionally brief."
+      ],
+      "note": "Mechanical signals only. These values do not measure literary quality."
+    },
+    "chapter_17": {
+      "timestamp": "2026-12-19T21:26:26.366122Z",
+      "path": "manuscript/chapters/chapter-17.md",
+      "word_count": 885,
+      "paragraph_count": 47,
+      "avg_paragraph_words": 18.8,
+      "max_paragraph_words": 49,
+      "dialogue_share": 0.054,
+      "warnings": [
+        "Chapter is very short for a full draft; confirm that it is intentionally brief."
+      ],
+      "note": "Mechanical signals only. These values do not measure literary quality."
+    },
+    "chapter_18": {
+      "timestamp": "2026-12-20T15:42:32.847781Z",
+      "path": "manuscript/chapters/chapter-18.md",
+      "word_count": 1508,
+      "paragraph_count": 89,
+      "avg_paragraph_words": 16.9,
+      "max_paragraph_words": 63,
+      "dialogue_share": 0.245,
+      "warnings": [],
       "note": "Mechanical signals only. These values do not measure literary quality."
     }
   }
